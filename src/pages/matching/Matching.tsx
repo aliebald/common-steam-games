@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useState } from "react";
-import { DropResult } from "react-beautiful-dnd";
+import { DropResult } from "@hello-pangea/dnd";
 import { Socket } from "socket.io-client";
 import { useNavigate } from "react-router";
 import { useMediaQuery } from "react-responsive";

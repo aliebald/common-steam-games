@@ -9,7 +9,7 @@ export default function Collapsible(props: {
 }) {
   const [collapsed, setCollapsed] = useState(true);
   const [hideContent, setHideContent] = useState(true);
-  const [lastTimeout, setLastTimeout] = useState<NodeJS.Timeout | undefined>(undefined);
+  const [lastTimeout, setLastTimeout] = useState<number | undefined>(undefined);
 
   /* This component uses css transition to animate opening and closing.
    * To remove the content after closing, we need to wait until the transition is finished.

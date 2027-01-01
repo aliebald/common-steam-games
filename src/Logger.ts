@@ -2,7 +2,7 @@ import React from "react";
 
 export class Logger {
   // Enable logger in prod with (reload afterwards): sessionStorage.setItem("SHOW_LOG", true);
-  private SHOW_LOG: boolean = process.env.NODE_ENV === "development" || sessionStorage.getItem("SHOW_LOG") === "true";
+  private SHOW_LOG: boolean = import.meta.env.DEV || sessionStorage.getItem("SHOW_LOG") === "true";
 
   /**
    * Wrapper for console.log, Prints to `stdout` with `newline` if logging is enabled.

@@ -4,7 +4,7 @@ import "./error.css";
 export default function Error(props: { error: ErrorType; removeError: () => void }) {
   useEffect(() => {
     const timeout = props.error.timeout;
-    let timer: NodeJS.Timeout | undefined;
+    let timer: number | undefined;
     if (timeout) {
       timer = setTimeout(() => {
         props.removeError();

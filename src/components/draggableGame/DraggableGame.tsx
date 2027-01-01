@@ -1,5 +1,5 @@
 import React, { memo } from "react";
-import { Draggable } from "react-beautiful-dnd";
+import { Draggable } from "@hello-pangea/dnd";
 import Game from "../game/Game";
 
 type DraggableGameProps = {

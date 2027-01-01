@@ -1,4 +1,4 @@
-import { DragDropContext, Droppable, DropResult, ResponderProvided } from "react-beautiful-dnd";
+import { DragDropContext, Droppable, DropResult, ResponderProvided } from "@hello-pangea/dnd";
 import React, { createRef, RefObject, useContext, useEffect, useState } from "react";
 import { compareTwoStrings } from "string-similarity";
 import DraggableGame from "../draggableGame/DraggableGame";
